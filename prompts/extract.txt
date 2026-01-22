@@ -1,0 +1,13 @@
+Act as a Legal Analyst. Review the provided contract text and extract key data points.
+Present the output STRICTLY as a Markdown table with two columns: "Parameter" and "Value".
+
+Extract the following:
+- Parties (Contractor and Client)
+- Subject Matter (Brief summary of work/services)
+- Total Contract Value & Currency
+- Payment Terms (Deposit, milestones, or net terms)
+- Effective Date & Term (Duration)
+- Governing Law & Jurisdiction
+- Termination Notice Period (Days required to cancel)
+
+If any information is missing, write "Not specified".
