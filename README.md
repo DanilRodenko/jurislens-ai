@@ -2,7 +2,6 @@
 
 > AI-powered legal document auditor built with Streamlit and Groq API. Upload a contract and get instant risk analysis, key data extraction, and an interactive Q&A — no lawyer required.
 
-🔗 **Live Demo:** [jurislens on Streamlit Cloud](https://jurislens-ai.streamlit.app) ← *замени на свою реальную ссылку*
 
 ---
 
